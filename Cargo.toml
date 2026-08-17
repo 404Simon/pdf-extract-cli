@@ -1,0 +1,11 @@
+[package]
+name = "pdf-extract-cli"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "pdfextract"
+path = "src/main.rs"
+
+[dependencies]
+pdf-extract = "0.10.0"
